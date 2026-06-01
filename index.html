@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahrul Ramadhan | Graphic & Web Designer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Climate+Crisis&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        black: '#0a0a0a',
+                        white: '#f5f5f5',
+                        gray: {
+                            400: '#9ca3af',
+                            800: '#1f2937',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-white font-poppins overflow-x-hidden selection:bg-white selection:text-black">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot hidden md:block"></div>
+    <div class="cursor-outline hidden md:block"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 mix-blend-difference px-6 py-4 flex justify-between items-center transition-all duration-300" id="navbar">
+        <a href="#home" class="text-2xl font-bold tracking-tight text-white hover:opacity-70 transition-opacity font-bebas tracking-wider">SR</a>
+        <div class="hidden md:flex space-x-8 text-white">
+            <a href="#home" class="text-sm uppercase tracking-widest hover:line-through transition-all">Home</a>
+            <a href="#about" class="text-sm uppercase tracking-widest hover:line-through transition-all">About</a>
+            <a href="#skills" class="text-sm uppercase tracking-widest hover:line-through transition-all">Skills</a>
+            <a href="#projects" class="text-sm uppercase tracking-widest hover:line-through transition-all">Projects</a>
+            <a href="#contact" class="text-sm uppercase tracking-widest hover:line-through transition-all">Contact</a>
+        </div>
+        <button class="md:hidden text-white" id="mobile-menu-btn">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-black z-40 flex flex-col justify-center items-center space-y-8 translate-x-full transition-transform duration-500 md:hidden">
+        <a href="#home" class="text-2xl uppercase tracking-widest text-white hover:text-gray-400 mobile-link">Home</a>
+        <a href="#about" class="text-2xl uppercase tracking-widest text-white hover:text-gray-400 mobile-link">About</a>
+        <a href="#skills" class="text-2xl uppercase tracking-widest text-white hover:text-gray-400 mobile-link">Skills</a>
+        <a href="#projects" class="text-2xl uppercase tracking-widest text-white hover:text-gray-400 mobile-link">Projects</a>
+        <a href="#contact" class="text-2xl uppercase tracking-widest text-white hover:text-gray-400 mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative px-4 pt-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="space-y-6 hero-content">
+                <p class="text-sm font-medium tracking-widest uppercase text-gray-400 reveal-text">Welcome to my universe</p>
+                <h1 class="text-6xl md:text-8xl lg:text-9xl leading-none font-climate text-white mix-blend-difference hero-title">
+                    SAHRUL
+                </h1>
+                <h2 class="text-2xl md:text-4xl font-light text-gray-400 font-bebas tracking-widest reveal-text">Graphic & Web Designer</h2>
+                <p class="text-lg text-gray-400 leading-relaxed max-w-xl font-poppins reveal-text">
+                    Crafting Digital Experiences with 7+ Years of Expertise. Minimalist approach, maximum impact.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4 reveal-text">
+                    <a href="#projects" class="btn-primary group">
+                        <span class="relative z-10 font-bold uppercase tracking-wider">View My Work</span>
+                        <div class="btn-bg"></div>
+                    </a>
+                    <a href="#contact" class="btn-secondary group">
+                        <span class="relative z-10 font-bold uppercase tracking-wider group-hover:text-black transition-colors">Get In Touch</span>
+                        <div class="btn-bg-white"></div>
+                    </a>
+                </div>
+                
+                <div class="grid grid-cols-3 gap-6 pt-12 border-t border-gray-800 reveal-text mt-8">
+                    <div>
+                        <div class="text-4xl font-climate text-white">7+</div>
+                        <div class="text-xs uppercase tracking-widest text-gray-400 mt-2">Years Experience</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-climate text-white">6+</div>
+                        <div class="text-xs uppercase tracking-widest text-gray-400 mt-2">Projects Done</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-climate text-white">3</div>
+                        <div class="text-xs uppercase tracking-widest text-gray-400 mt-2">Positions</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative lg:order-last order-first hero-image-container">
+                <div class="relative w-full max-w-md mx-auto aspect-[3/4] overflow-hidden group">
+                    <div class="absolute inset-0 bg-white transform translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2 duration-500"></div>
+                    <img src="images/u4lnlb0w_571129094_25206391102280517_7737089498979665902_n.jpg" alt="Sahrul Ramadhan" class="relative z-10 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out hero-img">
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center justify-center scroll-indicator opacity-50">
+            <span class="text-xs uppercase tracking-widest mb-2 writing-vertical">Scroll</span>
+            <div class="w-[1px] h-12 bg-white/30 overflow-hidden relative">
+                <div class="w-full h-full bg-white absolute top-0 left-0 animate-scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 px-4 sm:px-6 lg:px-8 bg-white text-black relative z-20">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="about-text space-y-8">
+                    <h2 class="text-6xl md:text-8xl font-climate mb-4 about-title">ABOUT<br>ME</h2>
+                    <div class="w-20 h-2 bg-black about-line"></div>
+                    
+                    <p class="text-lg text-gray-800 leading-relaxed font-poppins pt-6 font-bold">
+                        Graphic & Web Designer with over 7 years of professional experience. 
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed font-poppins">
+                        I possess a unique skill in combining creative visual aesthetics with technical programming capabilities. Experienced in building responsive, user-friendly websites and designing strong brand identities. I specialize in managing digital project lifecycles from design concept to coding and launch, ensuring every project delivers exceptional results.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <div class="badge-outline">
+                            <i data-lucide="code" class="w-4 h-4 mr-2"></i> Web Development
+                        </div>
+                        <div class="badge-outline">
+                            <i data-lucide="palette" class="w-4 h-4 mr-2"></i> Graphic Design
+                        </div>
+                        <div class="badge-outline">
+                            <i data-lucide="briefcase" class="w-4 h-4 mr-2"></i> UI/UX Design
+                        </div>
+                    </div>
+                    
+                    <div class="pt-8">
+                        <a href="pdf/CV SAHRUL RAMADHAN.pdf" target="_blank" class="btn-solid-black group flex items-center w-fit">
+                            <i data-lucide="download" class="w-5 h-5 mr-3 group-hover:-translate-y-1 transition-transform"></i>
+                            <span class="font-bold uppercase tracking-wider">Download Resumé</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="about-contact">
+                    <div class="border-4 border-black p-8 md:p-12 relative bg-white transform hover:-translate-y-2 transition-transform duration-500 hover:shadow-[16px_16px_0px_0px_rgba(0,0,0,1)]">
+                        <div class="absolute -top-6 -right-6 bg-black text-white p-4 hidden md:block">
+                            <i data-lucide="asterisk" class="w-8 h-8 animate-spin-slow"></i>
+                        </div>
+                        
+                        <h3 class="text-4xl font-bebas tracking-widest mb-8">Contact Info</h3>
+                        
+                        <div class="space-y-8">
+                            <div class="flex items-start space-x-6 group">
+                                <div class="p-3 bg-black text-white group-hover:bg-white group-hover:text-black border-2 border-black transition-colors">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold uppercase tracking-widest text-gray-500 mb-1">Email</p>
+                                    <a href="mailto:madhanart21@gmail.com" class="text-xl font-poppins font-bold hover:underline">madhanart21@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-6 group">
+                                <div class="p-3 bg-black text-white group-hover:bg-white group-hover:text-black border-2 border-black transition-colors">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold uppercase tracking-widest text-gray-500 mb-1">Phone</p>
+                                    <a href="tel:+62 817 7508 0044" class="text-xl font-poppins font-bold hover:underline">+62 817 7508 0044</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-6 group">
+                                <div class="p-3 bg-black text-white group-hover:bg-white group-hover:text-black border-2 border-black transition-colors">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold uppercase tracking-widest text-gray-500 mb-1">Location</p>
+                                    <p class="text-xl font-poppins font-bold">Bone-Bone, Kab. Luwu Utara</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-12 pt-8 border-t-2 border-black">
+                            <p class="text-sm font-bold uppercase tracking-widest mb-4">Follow Me</p>
+                            <div class="flex space-x-4">
+                                <a href="#" class="social-icon-light"><i data-lucide="linkedin"></i></a>
+                                <a href="#" class="social-icon-light"><i data-lucide="github"></i></a>
+                                <a href="#" class="social-icon-light"><i data-lucide="instagram"></i></a>
+                                <a href="#" class="social-icon-light"><i data-lucide="dribbble"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-32 px-4 sm:px-6 lg:px-8 bg-black text-white border-y border-white/20">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-24 skill-header">
+                <h2 class="text-6xl md:text-8xl font-climate mb-4 uppercase text-transparent stroke-text">Expertise</h2>
+                <div class="w-24 h-1 bg-white mx-auto mt-8"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-16 lg:gap-24">
+                <!-- Design Skills -->
+                <div class="skill-column space-y-10">
+                    <h3 class="text-4xl font-bebas tracking-widest border-b border-white/20 pb-4 flex justify-between items-center">
+                        Design <i data-lucide="pen-tool" class="text-white/50"></i>
+                    </h3>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>UI/UX Design</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="95%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>Graphic Design</span>
+                            <span>98%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="98%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>Adobe Photoshop</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="95%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>CorelDraw</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>Branding</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="92%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Development Skills -->
+                <div class="skill-column space-y-10">
+                    <h3 class="text-4xl font-bebas tracking-widest border-b border-white/20 pb-4 flex justify-between items-center">
+                        Development <i data-lucide="terminal" class="text-white/50"></i>
+                    </h3>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>HTML/CSS</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>PHP</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>Web Development</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="88%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>Responsive Design</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="92%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item group">
+                        <div class="flex justify-between font-poppins font-bold text-lg mb-2 uppercase tracking-wide">
+                            <span>Tailwind CSS</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 relative overflow-hidden">
+                            <div class="h-full bg-white w-0 skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-32 px-4 sm:px-6 lg:px-8 bg-white text-black">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 project-header">
+                <div>
+                    <p class="font-bold uppercase tracking-widest text-gray-500 mb-2">Selected Works</p>
+                    <h2 class="text-6xl md:text-8xl font-climate uppercase">Projects</h2>
+                </div>
+                <p class="max-w-xs text-sm font-poppins text-gray-600 mt-6 md:mt-0 font-bold border-l-4 border-black pl-4">
+                    A collection of digital products and web experiences I've crafted recently.
+                </p>
+            </div>
+            
+            <div class="space-y-32">
+                <!-- Project 1 -->
+                <div class="project-card grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 relative group overflow-hidden border-2 border-black">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 flex items-center justify-center backdrop-blur-sm">
+                            <a href="#" class="px-8 py-3 bg-white text-black font-bebas text-2xl hover:scale-110 transition-transform tracking-wider">View Project</a>
+                        </div>
+                        <img src="images/screencapture-localhost-lokalo-com-2026-05-28-13_28_33.png" alt="Lokalo Platform" class="w-full h-auto object-cover object-top aspect-video transform group-hover:scale-105 transition-transform duration-700 ease-out filter grayscale hover:grayscale-0">
+                    </div>
+                    <div class="lg:col-span-5 lg:pl-12">
+                        <p class="font-bebas text-2xl text-gray-500 mb-2">01</p>
+                        <h3 class="text-5xl font-bebas tracking-widest mb-4">Lokalo E-Commerce</h3>
+                        <p class="text-gray-600 mb-6 font-poppins">A modern, responsive e-commerce platform built for local businesses to showcase and sell their products seamlessly.</p>
+                        <div class="flex flex-wrap gap-2 mb-8">
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">Web Design</span>
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">UI/UX</span>
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">PHP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5 lg:pr-12 order-last lg:order-first">
+                        <p class="font-bebas text-2xl text-gray-500 mb-2">02</p>
+                        <h3 class="text-5xl font-bebas tracking-widest mb-4">Dashboard Sigembira</h3>
+                        <p class="text-gray-600 mb-6 font-poppins">An administrative dashboard for Mamuju Government, focusing on data visualization and clear reporting metrics for inspectors.</p>
+                        <div class="flex flex-wrap gap-2 mb-8">
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">Dashboard</span>
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">Data Viz</span>
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">Tailwind</span>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7 relative group overflow-hidden border-2 border-black order-first lg:order-last">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 flex items-center justify-center backdrop-blur-sm">
+                            <a href="#" class="px-8 py-3 bg-white text-black font-bebas text-2xl hover:scale-110 transition-transform tracking-wider">View Project</a>
+                        </div>
+                        <img src="images/screencapture-sigembira-mamuju-gov-id-dashboard-inspektorat-html-2026-03-27-13_18_48.png" alt="Sigembira Dashboard" class="w-full h-auto object-cover object-top aspect-video transform group-hover:scale-105 transition-transform duration-700 ease-out filter grayscale hover:grayscale-0">
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 relative group overflow-hidden border-2 border-black">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 flex items-center justify-center backdrop-blur-sm">
+                            <a href="#" class="px-8 py-3 bg-white text-black font-bebas text-2xl hover:scale-110 transition-transform tracking-wider">View Project</a>
+                        </div>
+                        <img src="images/screencapture-sigembira-mamuju-gov-id-laporan-html-2026-03-27-13_24_59.png" alt="Sigembira Laporan" class="w-full h-auto object-cover object-top aspect-video transform group-hover:scale-105 transition-transform duration-700 ease-out filter grayscale hover:grayscale-0">
+                    </div>
+                    <div class="lg:col-span-5 lg:pl-12">
+                        <p class="font-bebas text-2xl text-gray-500 mb-2">03</p>
+                        <h3 class="text-5xl font-bebas tracking-widest mb-4">Laporan Sigembira</h3>
+                        <p class="text-gray-600 mb-6 font-poppins">A comprehensive reporting module for Mamuju Gov, ensuring clean UI for complex data tables and seamless document generation.</p>
+                        <div class="flex flex-wrap gap-2 mb-8">
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">Web Dev</span>
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">UI Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5 lg:pr-12 order-last lg:order-first">
+                        <p class="font-bebas text-2xl text-gray-500 mb-2">04</p>
+                        <h3 class="text-5xl font-bebas tracking-widest mb-4">Web Interface Design</h3>
+                        <p class="text-gray-600 mb-6 font-poppins">A sleek, modern interface design focusing on typography and clear visual hierarchy for a smooth user experience.</p>
+                        <div class="flex flex-wrap gap-2 mb-8">
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">UI Design</span>
+                            <span class="text-xs font-bold uppercase tracking-widest border border-black px-3 py-1">Figma</span>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7 relative group overflow-hidden border-2 border-black order-first lg:order-last">
+                        <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 flex items-center justify-center backdrop-blur-sm">
+                            <a href="#" class="px-8 py-3 bg-white text-black font-bebas text-2xl hover:scale-110 transition-transform tracking-wider">View Project</a>
+                        </div>
+                        <img src="images/Screenshot 2026-05-24 214245.png" alt="Web Interface Design" class="w-full h-auto object-cover object-top aspect-video transform group-hover:scale-105 transition-transform duration-700 ease-out filter grayscale hover:grayscale-0">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-32 project-header">
+                <h3 class="text-4xl font-bebas tracking-widest mb-6">Have an idea?</h3>
+                <a href="#contact" class="inline-block border-b-2 border-black pb-1 text-2xl font-bold uppercase tracking-widest hover:bg-black hover:text-white hover:px-4 transition-all duration-300">Let's work together</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-black text-white py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div class="absolute top-0 w-full h-[1px] bg-gradient-to-r from-transparent via-white to-transparent opacity-20"></div>
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="grid md:grid-cols-2 gap-16 lg:gap-24 items-center">
+                <div class="footer-content">
+                    <h2 class="text-6xl md:text-8xl font-climate leading-none mb-6 text-white mix-blend-difference">SAY<br>HELLO</h2>
+                    <p class="text-xl text-gray-400 font-poppins max-w-md">
+                        Always available for freelance work if the right project comes along. Feel free to contact me!
+                    </p>
+                </div>
+                
+                <div class="footer-content space-y-12">
+                    <div>
+                        <p class="text-sm font-bold uppercase tracking-widest text-gray-500 mb-2">Send an email</p>
+                        <a href="mailto:madhanart21@gmail.com" class="text-3xl lg:text-4xl font-bebas tracking-widest hover:text-gray-400 transition-colors">madhanart21@gmail.com</a>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-8 border-t border-white/20 pt-12">
+                        <div>
+                            <p class="text-sm font-bold uppercase tracking-widest text-gray-500 mb-6">Socials</p>
+                            <div class="space-y-4 flex flex-col font-bebas tracking-widest text-xl">
+                                <a href="#" class="hover:translate-x-2 hover:text-gray-400 transition-all w-fit">LinkedIn</a>
+                                <a href="#" class="hover:translate-x-2 hover:text-gray-400 transition-all w-fit">GitHub</a>
+                                <a href="#" class="hover:translate-x-2 hover:text-gray-400 transition-all w-fit">Instagram</a>
+                                <a href="#" class="hover:translate-x-2 hover:text-gray-400 transition-all w-fit">Dribbble</a>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold uppercase tracking-widest text-gray-500 mb-6">Navigation</p>
+                            <div class="space-y-4 flex flex-col font-bebas tracking-widest text-xl">
+                                <a href="#home" class="hover:translate-x-2 hover:text-gray-400 transition-all w-fit">Home</a>
+                                <a href="#about" class="hover:translate-x-2 hover:text-gray-400 transition-all w-fit">About</a>
+                                <a href="#skills" class="hover:translate-x-2 hover:text-gray-400 transition-all w-fit">Skills</a>
+                                <a href="#projects" class="hover:translate-x-2 hover:text-gray-400 transition-all w-fit">Projects</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-32 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm font-bold uppercase tracking-widest footer-content">
+                <p>&copy; 2024 Sahrul Ramadhan.</p>
+                <p class="mt-4 md:mt-0 flex items-center">Made with <i data-lucide="heart" class="w-4 h-4 mx-2"></i> and Code</p>
+            </div>
+        </div>
+        
+        <div class="absolute -bottom-20 -right-20 text-[20vw] font-climate text-white/5 select-none pointer-events-none">SR</div>
+    </footer>
+
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>

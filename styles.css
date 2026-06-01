@@ -1,0 +1,206 @@
+/* styles.css */
+
+/* Fonts */
+.font-bebas {
+    font-family: 'Bebas Neue', cursive;
+}
+
+.font-climate {
+    font-family: 'Climate Crisis', cursive;
+}
+
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Base Styles & Utility Classes */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+    background: #333;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Custom Cursor */
+.cursor-dot,
+.cursor-outline {
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+.cursor-dot {
+    width: 8px;
+    height: 8px;
+    background-color: white;
+    mix-blend-difference: true;
+}
+
+.cursor-outline {
+    width: 40px;
+    height: 40px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    mix-blend-difference: true;
+    transition: width 0.2s, height 0.2s, background-color 0.2s;
+}
+
+.cursor-hover {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: transparent;
+}
+
+/* Typography Effects */
+.stroke-text {
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255,255,255,0.5);
+}
+
+.writing-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+/* Buttons */
+.btn-primary {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 2rem;
+    color: #0a0a0a;
+    overflow: hidden;
+    background: white;
+}
+
+.btn-primary .btn-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #cccccc;
+    transform: translateY(100%);
+    transition: transform 0.3s cubic-bezier(0.76, 0, 0.24, 1);
+    z-index: 0;
+}
+
+.btn-primary:hover .btn-bg {
+    transform: translateY(0);
+}
+
+.btn-secondary {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 2rem;
+    color: white;
+    overflow: hidden;
+    border: 1px solid white;
+}
+
+.btn-secondary .btn-bg-white {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: white;
+    transform: translateY(100%);
+    transition: transform 0.3s cubic-bezier(0.76, 0, 0.24, 1);
+    z-index: 0;
+}
+
+.btn-secondary:hover .btn-bg-white {
+    transform: translateY(0);
+}
+
+.btn-solid-black {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 2rem;
+    color: white;
+    background-color: black;
+    border: 2px solid black;
+    transition: all 0.3s ease;
+}
+
+.btn-solid-black:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Badges */
+.badge-outline {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    border: 1px solid black;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* Social Icons */
+.social-icon-light {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid black;
+    color: black;
+    transition: all 0.3s ease;
+}
+
+.social-icon-light:hover {
+    background-color: black;
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* Animations */
+@keyframes scrollLine {
+    0% {
+        transform: translateY(-100%);
+    }
+    100% {
+        transform: translateY(100%);
+    }
+}
+
+.animate-scroll-line {
+    animation: scrollLine 2s infinite ease-in-out;
+}
+
+/* Project Cards Image Filter for B&W feeling */
+.project-card img {
+    transition: filter 0.5s ease-out, transform 0.7s ease-out;
+}
+
+.project-card:hover img {
+    filter: grayscale(0%);
+}
